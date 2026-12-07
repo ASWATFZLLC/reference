@@ -31,6 +31,8 @@ Reference provides cheat sheets for the following:
 - [C](https://cheatsheets.ziwo.tech/c.html): C quick reference cheat sheet that provides basic syntax and methods.
 - [C++](https://cheatsheets.ziwo.tech/cpp.html): C++ quick reference cheat sheet that provides basic syntax and methods.
 - [C#](https://cheatsheets.ziwo.tech/cs.html): C# quick reference cheat sheet that provides basic syntax and methods.
+- [Codex CLI](https://cheatsheets.ziwo.tech/codex.html): A quick reference cheat sheet for Codex CLI keyboard shortcuts,
+  slash commands, and terminal workflows.
 - [CSS 3](https://cheatsheets.ziwo.tech/css.html): This is a quick reference cheat sheet for CSS goodness, listing selector
   syntax, properties, units and other useful bits of information.
 - [Dart](https://cheatsheets.ziwo.tech/dart.html): A Dart cheat sheet with the most important concepts, functions, methods,
@@ -188,7 +190,7 @@ Reference provides cheat sheets for the following:
 - [Twitter](https://cheatsheets.ziwo.tech/twitter.html): A visual cheat-sheet for the 26 keyboard shortcuts found on Twitter
 - [Android Studio](https://cheatsheets.ziwo.tech/android-studio.html): A visual cheat-sheet for the 130 keyboard shortcuts
   found in the Android Studio software
-- [Github](https://cheatsheets.ziwo.tech/github.html): A visual cheat-sheet for the 80 keyboard shortcuts found on Github.com
+- [GitHub](https://cheatsheets.ziwo.tech/github.html): A visual cheat-sheet for the 80 keyboard shortcuts found on GitHub.com
 - [Shopify](https://cheatsheets.ziwo.tech/shopify.html): A visual cheat-sheet for the 50 keyboard shortcuts found on the
   Shopify website
 - [Zoom](https://cheatsheets.ziwo.tech/zoom.html): A visual cheat-sheet for the 32 keyboard shortcuts found in Zoom. These
@@ -376,7 +378,7 @@ this project a truly resource. Please note that the primary domain for accessing
 For consistency, we encourage you to refer to the [https://cheatsheets.ziwo.tech/quickref](https://cheatsheets.ziwo.tech/quickref)
 when creating or editing cheat sheets. To get started with development, follow these steps:
 
-1. Clone Github repo `git clone https://github.com/Fechin/reference.git`
+1. Clone GitHub repo `git clone https://github.com/Fechin/reference.git`
 2. Install `npm` package manager (Read
    [installation guide](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm))
 3. Run `npm install` in the root folder to install dependencies.
